@@ -1,0 +1,10 @@
+[project]
+name = "messy-text-to-json"
+version = "0.1.0"
+description = "Turn messy job posts into validated JSON with Gemini + Pydantic"
+requires-python = ">=3.10"
+dependencies = [
+    "google-genai",
+    "pydantic",
+    "python-dotenv",
+]

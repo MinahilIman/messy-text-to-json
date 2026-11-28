@@ -1,0 +1,15 @@
+{
+  "job_title": "Backend Engineer",
+  "company": "CloudBase",
+  "location": null,
+  "remote": true,
+  "employment_type": "full-time",
+  "salary_min": null,
+  "salary_max": null,
+  "salary_currency": null,
+  "experience_years": null,
+  "skills": [
+    "Go",
+    "Kubernetes"
+  ]
+}

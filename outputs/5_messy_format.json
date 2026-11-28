@@ -1,0 +1,16 @@
+{
+  "job_title": "Frontend Engineer",
+  "company": "PixelWorks",
+  "location": "Karachi",
+  "remote": true,
+  "employment_type": "part-time",
+  "salary_min": 150000,
+  "salary_max": 200000,
+  "salary_currency": "PKR",
+  "experience_years": 3,
+  "skills": [
+    "React",
+    "TypeScript",
+    "CSS"
+  ]
+}

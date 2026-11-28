@@ -1,0 +1,15 @@
+{
+  "job_title": "Machine Learning Intern",
+  "company": "BrightLabs",
+  "location": "Berlin",
+  "remote": false,
+  "employment_type": "internship",
+  "salary_min": 1200,
+  "salary_max": 1200,
+  "salary_currency": "EUR",
+  "experience_years": 0,
+  "skills": [
+    "Python",
+    "PyTorch"
+  ]
+}

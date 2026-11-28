@@ -1,0 +1,16 @@
+{
+  "job_title": "Data Analyst",
+  "company": "ACME Corp",
+  "location": null,
+  "remote": true,
+  "employment_type": "contract",
+  "salary_min": 35,
+  "salary_max": 35,
+  "salary_currency": "USD",
+  "experience_years": 2,
+  "skills": [
+    "SQL",
+    "Excel",
+    "Tableau"
+  ]
+}
